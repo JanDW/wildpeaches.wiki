@@ -4,7 +4,7 @@ There are
 
 - [Table](#table)
 - [Letter](#letter)
-- [Pull quote](#pull%20quote)
+- [Pull quote](#pull-quote)
 
 
 ## Table
