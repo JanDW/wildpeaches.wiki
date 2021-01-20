@@ -11,6 +11,8 @@ To separate structure from content you can use the short codes. In other words, 
 
 ## Table
 
+Creates a wrapper around a table so it gets sized properly, and will be scrollable in viewports that are smaller than its width.
+
 Wrap your markdown table with :
 ```md
 {% table %}
@@ -24,7 +26,9 @@ Here’s [a real example](https://github.com/JanDW/wildpeaches/blame/53efa5960f7
 
 ## Letter
 
-Wrap your markdown table with :
+Shows the enclosed content on [a mildly skeuomorphic letter](https://wildpeaches.xyz/blog/marylin-and-the-goats/#letter). Retro!
+
+Wrap your markdown with :
 ```md
 {% letter %}
 ...
@@ -35,7 +39,7 @@ Here’s [a real example](https://github.com/JanDW/wildpeaches/blame/53efa5960f7
 
 ## Pull quote
 
-This one is a little different. Start by adding the data for the the pull quote to your yaml.
+[This one](https://wildpeaches.xyz/blog/marylin-and-the-goats/#marylin) is a little different. Start by adding the data for the the pull quote to your yaml.
 
 ```yaml
 pullQuote:
