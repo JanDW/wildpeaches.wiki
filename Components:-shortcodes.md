@@ -2,9 +2,9 @@ To separate structure from content you can use the short codes. In other words, 
 
 There are 
 
-- [Table](#Table)
-- [Letter](#Letter)
-- [Pull quote](#Pull%20quote)
+- [Table](#table)
+- [Letter](#letter)
+- [Pull quote](#pull%20quote)
 
 
 ## Table
