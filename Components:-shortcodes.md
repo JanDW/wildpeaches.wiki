@@ -2,9 +2,9 @@ To separate structure from content you can use the short codes. In other words, 
 
 There are 
 
-- [Table](bear://x-callback-url/open-note?id=F15C5491-ED42-4FFD-B9D7-4FD282A56C85-4387-00006E72738DB513&header=Table)
-- [Letter](bear://x-callback-url/open-note?id=F15C5491-ED42-4FFD-B9D7-4FD282A56C85-4387-00006E72738DB513&header=Letter)
-- [Pull quote](bear://x-callback-url/open-note?id=F15C5491-ED42-4FFD-B9D7-4FD282A56C85-4387-00006E72738DB513&header=Pull%20quote)
+- [Table](#Table)
+- [Letter](#Letter)
+- [Pull quote](#Pull%20quote)
 
 
 ## Table
