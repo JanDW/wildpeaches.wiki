@@ -1,6 +1,8 @@
-To separate structure from content you can use the short codes. In other words, shortcodes allow you to stop littering the markdown with html tags, and have a 
+## Intro 
 
-There are 
+To separate structure from content you can use the short codes. In other words, shortcodes allow you to stop littering the markdown with html tags. It also allows you to change the appearance of the components by editing them in one place. 
+
+### Table of Contents
 
 - [Table](#table)
 - [Letter](#letter)
@@ -46,7 +48,9 @@ pullQuote:
 In your markdown you can now call the `{% pullquote %}` [shortcode](https://www.11ty.dev/docs/languages/nunjucks/#shortcodes) and pass the yaml data as the arguments. 
 
 ⚠️ Since they aren’t named arguments, the **order matters**. 
+
 ⚠️ Make sure you have a comma after each argument, save the last one. Again, it matters.
+
 ⚠️ It doesn’t seem to be possible to pass in the `pullQuote` object with all its properties, so the properties need to be individually passed in as arguments.
 
 ```md
@@ -80,8 +84,8 @@ If you do not need block rendering use  `markdownLib.renderInline()` instead.
 
 ## Eleventy reference links
 
-[Template Language—Nunjucks | Eleventy, a simpler static site generator.](https://www.11ty.dev/docs/languages/nunjucks/#shortcodes)
-[Template Shortcodes | Eleventy, a simpler static site generator.](https://www.11ty.dev/docs/shortcodes/)
+- [Template Language—Nunjucks | Eleventy, a simpler static site generator.](https://www.11ty.dev/docs/languages/nunjucks/#shortcodes)
+- [Template Shortcodes | Eleventy, a simpler static site generator.](https://www.11ty.dev/docs/shortcodes/)
 
 
 
